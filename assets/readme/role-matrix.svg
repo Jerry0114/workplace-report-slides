@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="368" viewBox="0 0 1200 368"
+     role="img" aria-labelledby="title desc">
+  <title id="title">五级岗位对号入座汇报图谱</title>
+  <desc id="desc">展示基础员工、细分岗位组长、项目负责人、部门经理与 CEO 五级岗位在汇报中的对事骨架、对人维度与细节边界。</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', 'Noto Sans SC', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="368" rx="24" fill="#FAFBFD"/>
+  <rect x="1" y="1" width="1198" height="366" rx="23" fill="none" stroke="#DDE3F0" stroke-width="1.5"/>
+
+  <!-- Top Header & Progression Bar -->
+  <rect x="44" y="28" width="118" height="32" rx="8" fill="#2537B8"/>
+  <text x="103" y="50" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF" class="mono">5 LEVELS</text>
+  <text x="178" y="52" font-size="23" font-weight="800" fill="#181C27">五级岗位对号入座 · 视角由执行逐级升维至经营</text>
+  <text x="1156" y="50" text-anchor="end" font-size="16" font-weight="600" fill="#5B6478">不拿高管模板套基层 · 不把管理写成流水账</text>
+  <line x1="44" y1="76" x2="1156" y2="76" stroke="#E5E9F3" stroke-width="1.2"/>
+
+  <!-- 5 Cards (width=208, gap=18 => 5*208+4*18=1112, x starts at 44) -->
+  <!-- L1: 基础员工 -->
+  <g transform="translate(44 96)">
+    <rect width="208" height="242" rx="16" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.5"/>
+    <rect x="18" y="14" width="172" height="5" rx="2.5" fill="#64748B"/>
+    <text x="18" y="44" font-size="15" font-weight="700" fill="#64748B" class="mono">L1 · 执行层</text>
+    <text x="18" y="72" font-size="22" font-weight="800" fill="#181C27">基础员工</text>
+    <text x="18" y="106" font-size="17" font-weight="700" fill="#2537B8">对事：干实负责模块</text>
+    <text x="18" y="132" font-size="16.5" fill="#5B6478">真实产物＋排障过程</text>
+    <text x="18" y="164" font-size="17" font-weight="700" fill="#16724D">对人：协作与自省</text>
+    <text x="18" y="190" font-size="16.5" fill="#5B6478">少返工＋个人提升项</text>
+    <rect x="16" y="204" width="176" height="26" rx="7" fill="#F1F5F9"/>
+    <text x="104" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">严禁空谈公司战略</text>
+  </g>
+
+  <!-- L2: 细分岗位组长 -->
+  <g transform="translate(270 96)">
+    <rect width="208" height="242" rx="16" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.5"/>
+    <rect x="18" y="14" width="172" height="5" rx="2.5" fill="#2E6B62"/>
+    <text x="18" y="44" font-size="15" font-weight="700" fill="#2E6B62" class="mono">L2 · 基层带组</text>
+    <text x="18" y="72" font-size="22" font-weight="800" fill="#181C27">细分岗位组长</text>
+    <text x="18" y="106" font-size="17" font-weight="700" fill="#2537B8">对事：逐线条盘点</text>
+    <text x="18" y="132" font-size="16.5" fill="#5B6478">分工结果＋交付效率</text>
+    <text x="18" y="164" font-size="17" font-weight="700" fill="#16724D">对人：带组与自驱</text>
+    <text x="18" y="190" font-size="16.5" fill="#5B6478">协作机制＋晋升规划</text>
+    <rect x="16" y="204" width="176" height="26" rx="7" fill="#E6F2F0"/>
+    <text x="104" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="#2E6B62">体现团队与项目视角</text>
+  </g>
+
+  <!-- L3: 项目负责人 -->
+  <g transform="translate(496 96)">
+    <rect width="208" height="242" rx="16" fill="#FFFFFF" stroke="#B9C7F5" stroke-width="1.6"/>
+    <rect x="18" y="14" width="172" height="5" rx="2.5" fill="#3B52D4"/>
+    <text x="18" y="44" font-size="15" font-weight="700" fill="#3B52D4" class="mono">L3 · 专项垂直</text>
+    <text x="18" y="72" font-size="22" font-weight="800" fill="#181C27">项目负责人</text>
+    <text x="18" y="106" font-size="17" font-weight="700" fill="#2537B8">对事：目标与红黄绿</text>
+    <text x="18" y="132" font-size="16.5" fill="#5B6478">阶段成果＋带选项拍板</text>
+    <text x="18" y="164" font-size="17" font-weight="700" fill="#16724D">对人：必须独立分线</text>
+    <text x="18" y="190" font-size="16.5" fill="#5B6478">多岗位效率与协作好坏</text>
+    <rect x="16" y="204" width="176" height="26" rx="7" fill="#EEF1FD"/>
+    <text x="104" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="#2537B8">事与人严格分开讲</text>
+  </g>
+
+  <!-- L4: 部门经理 -->
+  <g transform="translate(722 96)">
+    <rect width="208" height="242" rx="16" fill="#FFFFFF" stroke="#2537B8" stroke-width="1.8"/>
+    <rect x="18" y="14" width="172" height="5" rx="2.5" fill="#2537B8"/>
+    <text x="18" y="44" font-size="15" font-weight="700" fill="#2537B8" class="mono">L4 · 中层经营</text>
+    <text x="18" y="72" font-size="22" font-weight="800" fill="#181C27">部门经理</text>
+    <text x="18" y="106" font-size="17" font-weight="700" fill="#2537B8">对事：主导与配合</text>
+    <text x="18" y="132" font-size="16.5" fill="#5B6478">先分项目再回部门总账</text>
+    <text x="18" y="164" font-size="17" font-weight="700" fill="#16724D">对人：架构与盘点</text>
+    <text x="18" y="190" font-size="16.5" fill="#5B6478">每人定位＋人力规划</text>
+    <rect x="16" y="204" width="176" height="26" rx="7" fill="#EEF1FD"/>
+    <text x="104" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="#2537B8">主导项重点深讲</text>
+  </g>
+
+  <!-- L5: CEO -->
+  <g transform="translate(948 96)">
+    <rect width="208" height="242" rx="16" fill="#162473" stroke="#162473" stroke-width="1.8"/>
+    <rect x="18" y="14" width="172" height="5" rx="2.5" fill="#60A5FA"/>
+    <text x="18" y="44" font-size="15" font-weight="700" fill="#93C5FD" class="mono">L5 · 全局决策</text>
+    <text x="18" y="72" font-size="22" font-weight="800" fill="#FFFFFF">CEO / 一号位</text>
+    <text x="18" y="106" font-size="17" font-weight="700" fill="#BFDBFE">对事：首页定基调</text>
+    <text x="18" y="132" font-size="16.5" fill="#E2E8F0">多业务目标·增长·解法</text>
+    <text x="18" y="164" font-size="17" font-weight="700" fill="#6EE7B7">对人：团队扩与缩</text>
+    <text x="18" y="190" font-size="16.5" fill="#E2E8F0">资源重配与组织规划</text>
+    <rect x="16" y="204" width="176" height="26" rx="7" fill="rgba(255,255,255,0.14)"/>
+    <text x="104" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">先摆基本盘与创收账</text>
+  </g>
+</svg>

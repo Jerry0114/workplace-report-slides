@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="450" viewBox="0 0 820 450">
+  <rect width="820" height="450" rx="24" fill="#e9edf8"/>
+  <g fill="#fff" stroke="#c9d1e6">
+    <rect x="49" y="110" width="220" height="225" rx="14"/>
+    <rect x="300" y="110" width="220" height="225" rx="14"/>
+    <rect x="551" y="110" width="220" height="225" rx="14"/>
+  </g>
+  <g fill="#4859b5" font-family="sans-serif" font-size="22">
+    <text x="73" y="158">REQUEST</text><text x="324" y="158">REVIEW</text><text x="575" y="158">HANDOFF</text>
+  </g>
+  <g stroke="#b1bbd6" stroke-width="8" stroke-linecap="round">
+    <path d="M73 203h145m-145 35h100m-100 35h122M324 203h145m-145 35h100m-100 35h122M575 203h145m-145 35h100m-100 35h122"/>
+  </g>
+</svg>

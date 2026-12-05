@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>汇报演示</title>
+  <link rel="stylesheet" href="slides.css">
+  <link rel="stylesheet" href="overrides.css">
+  <script defer src="theme.js"></script>
+  <script defer src="deck.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <main id="viewer">
+    <div id="stage"><article class="slide" id="slide"></article></div>
+    <nav aria-label="演示控制">
+      <button id="previous" type="button">上一页</button>
+      <span id="position" aria-live="polite"></span>
+      <button id="next" type="button">下一页</button>
+      <button id="overview-toggle" type="button" aria-controls="overview" aria-expanded="false">总览</button>
+      <button id="fullscreen" type="button">全屏</button>
+    </nav>
+    <aside id="overview" aria-label="页序总览" hidden><ol id="slide-list"></ol></aside>
+  </main>
+</body>
+</html>

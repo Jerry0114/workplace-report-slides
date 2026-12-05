@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <image href="images/cover-bg.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="88" y="176" width="8" height="214" rx="4" fill="#5EEAD4"/>
+  <text x="120" y="212" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#99F6E4">QUARTERLY WORK REPORT · 阶段工作汇报</text>
+  <text x="120" y="286" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">季度业务复盘与下阶段规划</text>
+  <text x="120" y="346" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="24" fill="#CBD5E1">对事讲清业务结果与取舍，对人盘清团队效率与成长</text>
+  <line x1="120" y1="454" x2="660" y2="454" stroke="#475569" stroke-width="1"/>
+  <text x="120" y="498" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#E2E8F0">汇报角色：部门经理（示例，可替换为任意岗位）</text>
+  <text x="120" y="534" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#94A3B8">汇报周期：2026 年第三季度 · 示例演示版</text>
+</svg>

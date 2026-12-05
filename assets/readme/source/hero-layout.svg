@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="680" viewBox="0 0 1200 680"
+     role="img" aria-labelledby="title desc">
+  <title id="title">邵聊职场AI · Workplace Report Slides</title>
+  <desc id="desc">按基础员工到 CEO 五级岗位对号入座，以对事加对人框架多轮磨透大纲与上屏稿，支持原生可编辑 PPTX 与离线 HTML 双形态交付及独立演讲建议稿。</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="100%" stop-color="#F2F5FC"/>
+    </linearGradient>
+    <filter id="card-shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#18224A" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="clip-html-proof">
+      <rect x="0" y="0" width="444" height="250" rx="10"/>
+    </clipPath>
+    <clipPath id="clip-edit-proof">
+      <rect x="0" y="0" width="388" height="218" rx="10"/>
+    </clipPath>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2537B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', 'Noto Sans SC', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background & Architectural Corner Marks -->
+  <rect width="1200" height="680" rx="26" fill="url(#bg-grad)"/>
+  <rect x="1" y="1" width="1198" height="678" rx="25" fill="none" stroke="#DDE3F0" stroke-width="1.5"/>
+  <path d="M22 36 V22 H36 M1164 22 H1178 V36 M22 644 V658 H36 M1164 658 H1178 V644" fill="none" stroke="#BCC6E0" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Top Header Bar -->
+  <g id="top-bar" transform="translate(48 34)">
+    <!-- Brand Mark (40x40 scaled from 128x128) -->
+    <g transform="scale(0.3125)">
+      <rect x="4" y="4" width="120" height="120" rx="28" fill="#2537B8"/>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M33 27 C33 24.2 35.2 22 38 22 H72 C87.5 22 97 31 97 44.5 C97 58 87.5 67 72 67 H51 V101 C51 103.8 48.8 106 46 106 H38 C35.2 106 33 103.8 33 101 Z M51 37 V52 H70.5 C76.8 52 80.5 49 80.5 44.5 C80.5 40 76.8 37 70.5 37 Z" fill="#FFFFFF"/><path d="M67.5 72.5 H83.5 L98.5 101.2 C99.7 103.5 98 106 95.4 106 H82.2 C80.5 106 79 105 78.2 103.5 Z" fill="#FFFFFF"/>
+    </g>
+    <text x="52" y="28" font-size="23" font-weight="800" fill="#181C27" letter-spacing="-0.3">Workplace → Slides</text>
+    <text x="266" y="28" font-size="20" font-weight="500" fill="#5B6478">· 邵聊职场AI / 开源 AI Skill</text>
+
+    <!-- Right Version Pill -->
+    <rect x="804" y="2" width="300" height="36" rx="18" fill="#EEF1FD" stroke="#C8D3F7" stroke-width="1.2"/>
+    <text x="954" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#2537B8">v2.0 · MIT · 可编辑 PPTX + HTML</text>
+  </g>
+
+  <!-- Left Column: Title + Subtitle + Flow Gate Card -->
+  <g id="hero-left" transform="translate(48 104)">
+    <text x="0" y="64" font-size="58" font-weight="800" fill="#181C27" letter-spacing="-1">把零散工作变成</text>
+    <text x="0" y="136" font-size="58" font-weight="800" fill="#2537B8" letter-spacing="-1">拿结果的汇报。</text>
+
+    <text x="0" y="182" font-size="21" font-weight="500" fill="#4B5568">按五级岗位对号入座，用「对事 + 对人」框架磨透大纲，</text>
+    <text x="0" y="214" font-size="21" font-weight="500" fill="#4B5568">一键交付原生可编辑 PPTX、离线 HTML 与独立演讲稿。</text>
+
+    <!-- Left Process Gate Box -->
+    <g id="left-gates" transform="translate(0 250)">
+      <rect width="474" height="236" rx="20" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.5"/>
+
+      <!-- Row 0: 5 Role Levels -->
+      <rect x="18" y="18" width="438" height="48" rx="12" fill="#FAFBFD" stroke="#E2E8F0" stroke-width="1.2"/>
+      <rect x="28" y="28" width="76" height="28" rx="8" fill="#181C27"/>
+      <text x="66" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">五级岗位</text>
+      <text x="116" y="48" font-size="17" font-weight="700" fill="#181C27">基础 · 组长 · 项目 · 经理 · CEO</text>
+      <rect x="364" y="28" width="82" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="405" y="47" text-anchor="middle" font-size="13.5" font-weight="600" fill="#5B6478">对号入座</text>
+
+      <!-- Vertical Arrow 0 -> 1 -->
+      <line x1="48" y1="68" x2="48" y2="88" stroke="#2537B8" stroke-width="1.8" marker-end="url(#blue-arrow)"/>
+
+      <!-- Row 1: Gate 1 & 2 -->
+      <rect x="18" y="92" width="438" height="54" rx="13" fill="#EEF1FD" stroke="#B9C7F5" stroke-width="1.4"/>
+      <circle cx="48" cy="119" r="14" fill="#2537B8"/>
+      <text x="48" y="125" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="74" y="126" font-size="19" font-weight="700" fill="#162473">多轮打磨大纲与上屏稿</text>
+      <rect x="334" y="104" width="110" height="30" rx="15" fill="#EFF9F4" stroke="#8AD0B1" stroke-width="1.2"/>
+      <text x="389" y="124" text-anchor="middle" font-size="14.5" font-weight="700" fill="#16724D">✓ 两次确认</text>
+
+      <!-- Vertical Arrow 1 -> 2 -->
+      <line x1="48" y1="148" x2="48" y2="164" stroke="#2537B8" stroke-width="1.8" marker-end="url(#blue-arrow)"/>
+
+      <!-- Row 2: Template & Dual Output -->
+      <rect x="18" y="168" width="438" height="54" rx="13" fill="#EEF1FD" stroke="#B9C7F5" stroke-width="1.4"/>
+      <circle cx="48" cy="195" r="14" fill="#2537B8"/>
+      <text x="48" y="201" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="74" y="202" font-size="19" font-weight="700" fill="#162473">品牌模板与双端口交付</text>
+      <rect x="334" y="180" width="110" height="30" rx="15" fill="#EFF9F4" stroke="#8AD0B1" stroke-width="1.2"/>
+      <text x="389" y="200" text-anchor="middle" font-size="14.5" font-weight="700" fill="#16724D">✓ 三轨验收</text>
+    </g>
+  </g>
+
+  <!-- Bridge Arrow Left -> Right -->
+  <line x1="528" y1="472" x2="556" y2="472" stroke="#2537B8" stroke-width="2.4" marker-end="url(#blue-arrow)"/>
+
+  <!-- Right Column: Genuine Dual-Format Proof Showcase -->
+  <g id="hero-right" transform="translate(564 102)">
+    <rect width="588" height="432" rx="22" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.5"/>
+    <!-- Panel Header -->
+    <circle cx="28" cy="34" r="5.5" fill="#2537B8"/>
+    <text x="44" y="41" font-size="20" font-weight="800" fill="#181C27">双形态内置模板实样</text>
+    <text x="562" y="40" text-anchor="end" font-size="17" font-weight="500" fill="#5B6478">原生可编辑 PPTX · 离线 HTML</text>
+    <line x1="22" y1="58" x2="566" y2="58" stroke="#E8EDF6" stroke-width="1.2"/>
+
+    <!-- Inner Stage Frame -->
+    <rect x="20" y="72" width="548" height="340" rx="14" fill="#EEF2FA"/>
+
+    <!-- Back Proof: Genuine HTML Dual Slide (Page 4) -->
+    <g transform="translate(34 86)" filter="url(#card-shadow)">
+      <rect width="444" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+      <image href="html-proof.png" width="444" height="250" clip-path="url(#clip-html-proof)" preserveAspectRatio="xMidYMid slice"/>
+    </g>
+
+    <!-- Front Proof: Genuine Editable Roadmap & Decision Slide (Page 7) -->
+    <g transform="translate(166 178)" filter="url(#card-shadow)">
+      <rect width="388" height="218" rx="10" fill="#FFFFFF" stroke="#2537B8" stroke-width="1.6"/>
+      <image href="editable-proof.png" width="388" height="218" clip-path="url(#clip-edit-proof)" preserveAspectRatio="xMidYMid slice"/>
+    </g>
+
+    <!-- Floating Proof Badges -->
+    <g transform="translate(36 358)">
+      <rect width="230" height="36" rx="18" fill="#181C27"/>
+      <text x="115" y="24" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">离线 HTML · 10 种职场版式</text>
+    </g>
+    <g transform="translate(362 358)">
+      <rect width="184" height="36" rx="18" fill="#2537B8"/>
+      <text x="92" y="24" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">原生可编辑 .pptx</text>
+    </g>
+
+    <!-- Bottom Guarantee Strip under Right Card -->
+    <g transform="translate(0 448)">
+      <rect width="588" height="44" rx="16" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.4"/>
+      <circle cx="28" cy="22" r="11" fill="#2537B8"/>
+      <path d="M23.5 22 L26.5 25 L32.5 18.5" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="48" y="28" font-size="17" font-weight="700" fill="#181C27">反对一键空壳 · 严防岗位错配 · 配套独立演讲稿</text>
+      <rect x="486" y="8" width="88" height="28" rx="14" fill="#EFF9F4" stroke="#8AD0B1" stroke-width="1.1"/>
+      <text x="530" y="27" text-anchor="middle" font-size="14" font-weight="700" fill="#16724D">开箱试跑</text>
+    </g>
+  </g>
+
+  <!-- Bottom Divider & 4 Key Feature Highlights -->
+  <line x1="48" y1="612" x2="1152" y2="612" stroke="#E2E8F0" stroke-width="1.2"/>
+  <g id="hero-footer-bullets" transform="translate(48 648)">
+    <circle cx="6" cy="-6" r="4.5" fill="#2537B8"/>
+    <text x="20" y="0" font-size="19" font-weight="700" fill="#162473">五级岗位对号入座</text>
+
+    <circle cx="274" cy="-6" r="4.5" fill="#2537B8"/>
+    <text x="288" y="0" font-size="19" font-weight="700" fill="#162473">对事 + 对人双维度</text>
+
+    <circle cx="554" cy="-6" r="4.5" fill="#2537B8"/>
+    <text x="568" y="0" font-size="19" font-weight="700" fill="#162473">公司模板解析与打造</text>
+
+    <circle cx="854" cy="-6" r="4.5" fill="#2537B8"/>
+    <text x="868" y="0" font-size="19" font-weight="700" fill="#162473">双格式交付与演讲稿</text>
+  </g>
+</svg>

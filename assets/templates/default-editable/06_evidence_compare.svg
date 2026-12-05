@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAFC"/><rect x="0" y="0" width="1280" height="6" fill="#2E6B62"/><text x="60" y="44" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#2E6B62">03 · 交付证据与前后对比</text><text x="60" y="84" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="700" fill="#1E293B">改版后操作路径由 5 步收紧至 2 步，研发视觉返工率从 28% 压降至 9%</text><rect x="60" y="98" width="76" height="4" rx="2" fill="#2E6B62"/><line x1="60" y1="676" x2="1220" y2="676" stroke="#CBD5E1" stroke-width="1"/><text x="60" y="702" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#64748B">职场阶段工作汇报 · 通用默认模板示例</text><text x="1220" y="702" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">06</text>
+
+  <rect x="60" y="132" width="554" height="398" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="84" y="156" width="132" height="32" rx="16" fill="#F1F5F9"/>
+  <text x="150" y="178" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">改版前 · 旧流程</text>
+  <rect x="84" y="206" width="506" height="194" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="6,6"/>
+  <text x="337" y="294" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#64748B">真实旧版界面截图或流程证据位</text>
+  <text x="337" y="328" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#94A3B8">替换时保持原图比例，不拉伸不裁切</text>
+  <text x="84" y="438" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 信息分散在 5 个页面，首次提交跳出率高</text>
+  <text x="84" y="472" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 异常状态未前置约定，联调阶段视觉返工率 28%</text>
+  <text x="84" y="506" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#64748B">对照基准：Q2 连续 3 个版本统计均值</text>
+
+  <rect x="666" y="132" width="554" height="398" rx="12" fill="#FFFFFF" stroke="#2E6B62" stroke-width="2"/>
+  <rect x="690" y="156" width="144" height="32" rx="16" fill="#E6F2F0"/>
+  <text x="762" y="178" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#2E6B62">改版后 · 已上线</text>
+  <rect x="690" y="206" width="506" height="194" rx="8" fill="#E6F2F0" stroke="#2E6B62" stroke-dasharray="6,6"/>
+  <text x="943" y="294" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E6B62">真实新版全景截图或实测图表位</text>
+  <text x="943" y="328" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#475569">优先放完整全景界面，再用局部说明变化</text>
+  <text x="690" y="438" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1E293B">· 合并核心字段为 2 步完成，首周转化 +4.2 pct</text>
+  <text x="690" y="472" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1E293B">· 建立前置状态走查表，研发返工率降至 9%</text>
+  <text x="690" y="506" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#2E6B62">可复用沉淀：检查清单已同步给其他 2 个业务组</text>
+
+  <rect x="60" y="556" width="1160" height="90" rx="10" fill="#1E293B"/>
+  <text x="90" y="592" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#99F6E4">验证边界与下一步</text>
+  <text x="90" y="624" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFFFFF">常规流量下已全量验证通过；高峰大促并发场景下月补测压测数据后再固化为全团队默认组件。</text>
+</svg>

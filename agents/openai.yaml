@@ -1,0 +1,4 @@
+interface:
+  display_name: "职场汇报 PPT"
+  short_description: "五级岗位对号入座，内置公司模板打造与原生可编辑 PPTX／离线 HTML 双交付端口"
+  default_prompt: "使用 $workplace-report-slides 先按我的岗位角色（基础员工/细分岗位组长/项目负责人/部门经理/CEO）、听众和目标打磨大纲与上屏稿，再基于公司模板（或按品牌打造模板）输出可编辑 PPTX 或 HTML 及演讲建议稿。"

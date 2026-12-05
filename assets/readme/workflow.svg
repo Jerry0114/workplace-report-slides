@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="452" viewBox="0 0 1200 452"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Workplace Report Slides 五步工作流</title>
+  <desc id="desc">展示从零散资料到演讲交付的完整流程：资料核对与岗位对号入座、人工确认大纲、人工确认上屏稿、模板决策或打造、双端口生成与三轨验收、独立演讲建议稿。</desc>
+
+  <defs>
+    <marker id="wf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2537B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', 'Noto Sans SC', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="452" rx="24" fill="#FAFBFD"/>
+  <rect x="1" y="1" width="1198" height="450" rx="23" fill="none" stroke="#DDE3F0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="44" y="30" width="116" height="32" rx="8" fill="#2537B8"/>
+  <text x="102" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF" class="mono">WORKFLOW</text>
+  <text x="176" y="54" font-size="24" font-weight="800" fill="#181C27">从零散工作资料到拿结果汇报的五步流程</text>
+
+  <rect x="760" y="32" width="184" height="28" rx="14" fill="#EEF1FD" stroke="#2537B8" stroke-width="1.2"/>
+  <text x="852" y="51" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2537B8">蓝框 · 两次人工确认</text>
+  <rect x="958" y="32" width="198" height="28" rx="14" fill="#EFF9F4" stroke="#16724D" stroke-width="1.2"/>
+  <text x="1057" y="51" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16724D">绿框 · 三轨验收与讲稿</text>
+
+  <line x1="44" y1="80" x2="1156" y2="80" stroke="#E5E9F3" stroke-width="1.2"/>
+
+  <!-- 5 main flow cards across (width=204, gap=23 => 5*204+4*23=1112, x starts at 44) -->
+  <!-- Stage 01 -->
+  <g transform="translate(44 102)">
+    <rect width="204" height="240" rx="16" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.5"/>
+    <rect x="16" y="16" width="46" height="28" rx="8" fill="#F2F4FA"/>
+    <text x="39" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#5B6478" class="mono">01</text>
+    <text x="16" y="80" font-size="21" font-weight="800" fill="#181C27">核对与定职级</text>
+    <text x="16" y="114" font-size="17.5" fill="#5B6478">盘点资料与五种状态</text>
+    <text x="16" y="142" font-size="17.5" fill="#5B6478">五级岗位对号入座</text>
+    <text x="16" y="170" font-size="17.5" fill="#5B6478">立住对事＋对人骨架</text>
+    <rect x="16" y="194" width="172" height="30" rx="8" fill="#F5F7FC"/>
+    <text x="102" y="214" text-anchor="middle" font-size="14" font-weight="600" fill="#5B6478" class="mono">role-methods.md</text>
+  </g>
+  <line x1="250" y1="222" x2="269" y2="222" stroke="#2537B8" stroke-width="2" marker-end="url(#wf-arrow)"/>
+
+  <!-- Stage 02: Gate 1 -->
+  <g transform="translate(271 102)">
+    <rect width="204" height="240" rx="16" fill="#EEF1FD" stroke="#2537B8" stroke-width="2"/>
+    <circle cx="32" cy="30" r="14" fill="#2537B8"/>
+    <text x="32" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="54" y="36" font-size="15.5" font-weight="700" fill="#2537B8">人工确认门禁</text>
+    <text x="16" y="80" font-size="21" font-weight="800" fill="#162473">多轮磨透大纲</text>
+    <text x="16" y="114" font-size="17.5" fill="#32407B">提炼一句话主线</text>
+    <text x="16" y="142" font-size="17.5" fill="#32407B">结论标题守门测试</text>
+    <text x="16" y="170" font-size="17.5" fill="#32407B">稳定页 ID 溯源事实</text>
+    <rect x="16" y="194" width="172" height="30" rx="8" fill="#FFFFFF" stroke="#C8D3F7" stroke-width="1"/>
+    <text x="102" y="214" text-anchor="middle" font-size="14.5" font-weight="600" fill="#2537B8" class="mono">outline-gate</text>
+  </g>
+  <line x1="477" y1="222" x2="496" y2="222" stroke="#2537B8" stroke-width="2" marker-end="url(#wf-arrow)"/>
+
+  <!-- Stage 03: Gate 2 -->
+  <g transform="translate(498 102)">
+    <rect width="204" height="240" rx="16" fill="#EEF1FD" stroke="#2537B8" stroke-width="2"/>
+    <circle cx="32" cy="30" r="14" fill="#2537B8"/>
+    <text x="32" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="54" y="36" font-size="15.5" font-weight="700" fill="#2537B8">人工确认门禁</text>
+    <text x="16" y="80" font-size="21" font-weight="800" fill="#162473">定稿上屏内容</text>
+    <text x="16" y="114" font-size="17.5" fill="#32407B">按职级控细节颗粒度</text>
+    <text x="16" y="142" font-size="17.5" fill="#32407B">守容量红线宁拆不挤</text>
+    <text x="16" y="170" font-size="17.5" fill="#32407B">锁定真实素材与口径</text>
+    <rect x="16" y="194" width="172" height="30" rx="8" fill="#FFFFFF" stroke="#C8D3F7" stroke-width="1"/>
+    <text x="102" y="214" text-anchor="middle" font-size="14.5" font-weight="600" fill="#2537B8" class="mono">on-screen-spec</text>
+  </g>
+  <line x1="704" y1="222" x2="723" y2="222" stroke="#2537B8" stroke-width="2" marker-end="url(#wf-arrow)"/>
+
+  <!-- Stage 04 -->
+  <g transform="translate(725 102)">
+    <rect width="204" height="240" rx="16" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.5"/>
+    <rect x="16" y="16" width="46" height="28" rx="8" fill="#F2F4FA"/>
+    <text x="39" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#5B6478" class="mono">04</text>
+    <text x="16" y="80" font-size="21" font-weight="800" fill="#181C27">模板与双端生成</text>
+    <text x="16" y="114" font-size="17.5" fill="#5B6478">有模板免软解包沿用</text>
+    <text x="16" y="142" font-size="17.5" fill="#5B6478">无模板按品牌造母版</text>
+    <text x="16" y="170" font-size="17.5" fill="#5B6478">输出 PPTX 或 HTML</text>
+    <rect x="16" y="194" width="172" height="30" rx="8" fill="#F5F7FC"/>
+    <text x="102" y="214" text-anchor="middle" font-size="14" font-weight="600" fill="#5B6478" class="mono">ppt_engine.py</text>
+  </g>
+  <line x1="931" y1="222" x2="950" y2="222" stroke="#2537B8" stroke-width="2" marker-end="url(#wf-arrow)"/>
+
+  <!-- Stage 05+06 Verified Delivery + Speaker Guide -->
+  <g transform="translate(952 102)">
+    <rect width="204" height="240" rx="16" fill="#F3FBF7" stroke="#16724D" stroke-width="1.8"/>
+    <rect x="16" y="16" width="114" height="28" rx="8" fill="#16724D"/>
+    <text x="73" y="35" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">✓ 验收与讲稿</text>
+    <text x="16" y="80" font-size="21" font-weight="800" fill="#114C34">三轨验收交付</text>
+    <text x="16" y="114" font-size="17.5" fill="#2A5E48">内容回读＋实图审验</text>
+    <text x="16" y="142" font-size="17.5" fill="#2A5E48">对象与安全区双校验</text>
+    <text x="16" y="170" font-size="17.5" fill="#2A5E48">附职级演讲与问答稿</text>
+    <rect x="16" y="194" width="172" height="30" rx="8" fill="#FFFFFF" stroke="#BFE3D2" stroke-width="1"/>
+    <text x="102" y="214" text-anchor="middle" font-size="14" font-weight="600" fill="#16724D" class="mono">verify + speaker</text>
+  </g>
+
+  <!-- Bottom Discipline Strip -->
+  <g transform="translate(44 366)">
+    <rect width="1112" height="58" rx="14" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.4"/>
+    <rect x="14" y="13" width="136" height="32" rx="8" fill="#EEF1FD"/>
+    <text x="82" y="35" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2537B8">核心方法铁律</text>
+    <text x="168" y="36" font-size="18.5" font-weight="500" fill="#252934">严防岗位错配（只升维半格）；版式服务内容形成共振；把 AI 省下的排版时间拿来练演讲。</text>
+  </g>
+</svg>

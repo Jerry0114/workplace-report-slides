@@ -1,0 +1,27 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Local working outputs & private report materials (never commit)
+output/
+projects/
+company-templates/
+imported-tpl/
+try-html/
+try-report*/
+demo/
+exports/
+dist/
+tmp/
+*.env
+.env*

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAFC"/><rect x="0" y="0" width="1280" height="6" fill="#2E6B62"/><text x="60" y="44" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#2E6B62">02 · 对事与对人双维度复盘</text><text x="60" y="84" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="700" fill="#1E293B">对事：主导项目拿稳增量结果；对人：骨干扛线清晰，下季补强数据能力</text><rect x="60" y="98" width="76" height="4" rx="2" fill="#2E6B62"/><line x1="60" y1="676" x2="1220" y2="676" stroke="#CBD5E1" stroke-width="1"/><text x="60" y="702" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#64748B">职场阶段工作汇报 · 通用默认模板示例</text><text x="1220" y="702" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">05</text>
+
+  <rect x="60" y="132" width="564" height="422" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="60" y="132" width="564" height="48" rx="12" fill="#1E293B"/>
+  <text x="88" y="164" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">对事｜业务主导与配合结果</text>
+  <text x="88" y="218" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E6B62">1. 本部门主导项目（重点展开）</text>
+  <text x="88" y="250" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 完成核心流程 3 个关键场景改版并全量上线</text>
+  <text x="88" y="280" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 带动首周新客转化率提升 4.2 个百分点（实绩）</text>
+  <line x1="88" y1="308" x2="596" y2="308" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="344" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">2. 跨部门配合业务（整体交代）</text>
+  <text x="88" y="376" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 承接常规支持 128 单，按期交付率 96%</text>
+  <text x="88" y="406" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 配合兄弟部门完成 2 次重点活动落地</text>
+  <line x1="88" y1="434" x2="596" y2="434" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="470" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#B45309">3. 当前核心不足</text>
+  <text x="88" y="502" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 渠道回流归因存在 2 天延迟，影响周度调优速度</text>
+
+  <rect x="656" y="132" width="564" height="422" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="656" y="132" width="564" height="48" rx="12" fill="#2E6B62"/>
+  <text x="684" y="164" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">对人｜团队架构、效率与人员盘点</text>
+  <text x="684" y="218" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E6B62">1. 团队架构与分工（12 人分 3 条线）</text>
+  <text x="684" y="250" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 主力产品线 6 人 / 增长支持线 4 人 / 公共基建 2 人</text>
+  <text x="684" y="280" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 人均有效产出周期较上季缩短 19%</text>
+  <line x1="684" y1="308" x2="1192" y2="308" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="684" y="344" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">2. 人员盘点与角色定位</text>
+  <text x="684" y="376" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 核心骨干 3 人：已具备独立带线与跨部门推进能力</text>
+  <text x="684" y="406" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· 成长梯队 2 名新人：通过导师带教已独立承接常规项</text>
+  <line x1="684" y1="434" x2="1192" y2="434" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="684" y="470" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E6B62">3. 后续人员规划</text>
+  <text x="684" y="502" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">· Q4 拟申请补招 1 名数据分析岗，补齐归因复盘短板</text>
+
+  <rect x="60" y="576" width="1160" height="70" rx="10" fill="#E6F2F0"/>
+  <text x="88" y="618" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1E293B">要点提示：项目负责人汇报时，建议将「对事」与「对人」彻底拆成独立页面分别讲透。</text>
+</svg>

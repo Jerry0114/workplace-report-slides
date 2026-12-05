@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAFC"/><rect x="0" y="0" width="1280" height="6" fill="#2E6B62"/><text x="60" y="44" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#2E6B62">01 · 经营基调与核心指标</text><text x="60" y="84" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="700" fill="#1E293B">核心业务守住目标基本盘，但高意向转化环节仍需下季度补齐</text><rect x="60" y="98" width="76" height="4" rx="2" fill="#2E6B62"/><line x1="60" y1="676" x2="1220" y2="676" stroke="#CBD5E1" stroke-width="1"/><text x="60" y="702" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#64748B">职场阶段工作汇报 · 通用默认模板示例</text><text x="1220" y="702" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">04</text>
+
+  <rect x="60" y="132" width="366" height="214" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="60" y="132" width="366" height="6" rx="3" fill="#2E6B62"/>
+  <text x="88" y="176" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#475569">核心目标达成率（实绩）</text>
+  <text x="88" y="252" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="56" font-weight="700" fill="#2E6B62">108.4%</text>
+  <text x="88" y="294" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#15803D">环比 +6.2 pct · 统计周期 Q3 全季</text>
+  <text x="88" y="322" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#64748B">主导业务线贡献 74% 增量</text>
+
+  <rect x="457" y="132" width="366" height="214" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="457" y="132" width="366" height="6" rx="3" fill="#1E293B"/>
+  <text x="485" y="176" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#475569">重点交付按期率（实绩）</text>
+  <text x="485" y="252" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="56" font-weight="700" fill="#1E293B">94.0%</text>
+  <text x="485" y="294" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#475569">17 项核心里程碑按期交付 16 项</text>
+  <text x="485" y="322" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#64748B">1 项受第三方接口影响顺延 5 天</text>
+
+  <rect x="854" y="132" width="366" height="214" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="854" y="132" width="366" height="6" rx="3" fill="#B45309"/>
+  <text x="882" y="176" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#475569">单线索获客成本变化（试点）</text>
+  <text x="882" y="252" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="56" font-weight="700" fill="#B45309">-18.0%</text>
+  <text x="882" y="294" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#B45309">样本：2 个核心渠道近 30 天实测</text>
+  <text x="882" y="322" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#64748B">全渠道放大效果仍待 Q4 验证</text>
+
+  <rect x="60" y="374" width="1160" height="170" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="88" y="414" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">业务结构拆解（主导线 vs 配合线）</text>
+  <text x="88" y="454" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">主导业务 A（主力增量）</text>
+  <rect x="330" y="438" width="640" height="20" rx="6" fill="#E2E8F0"/>
+  <rect x="330" y="438" width="474" height="20" rx="6" fill="#2E6B62"/>
+  <text x="990" y="454" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#2E6B62">74% 增量贡献（已全量）</text>
+  <text x="88" y="502" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#334155">配合业务 B（跨部门支撑）</text>
+  <rect x="330" y="486" width="640" height="20" rx="6" fill="#E2E8F0"/>
+  <rect x="330" y="486" width="166" height="20" rx="6" fill="#475569"/>
+  <text x="990" y="502" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#475569">26% 支撑交付（按期稳态）</text>
+
+  <rect x="60" y="570" width="1160" height="76" rx="10" fill="#E6F2F0"/>
+  <rect x="60" y="570" width="8" height="76" rx="4" fill="#2E6B62"/>
+  <text x="90" y="602" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#2E6B62">管理判断与下一步取舍</text>
+  <text x="90" y="630" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#1E293B">Q4 暂停低效长尾渠道投入，把 70% 机动人力集中到主导业务 A 的转化提效与留存承接上。</text>
+</svg>

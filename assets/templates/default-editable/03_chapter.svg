@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <image href="images/chapter-bg.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="580" y="226" width="120" height="36" rx="18" fill="#2E6B62"/>
+  <text x="640" y="250" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">PART 01</text>
+  <text x="640" y="348" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">业务总账与阶段成果</text>
+  <rect x="596" y="384" width="88" height="4" rx="2" fill="#5EEAD4"/>
+  <text x="640" y="438" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22" fill="#CBD5E1">先看核心指标达成与结构变化，再拆解关键交付与卡点解法</text>
+</svg>
