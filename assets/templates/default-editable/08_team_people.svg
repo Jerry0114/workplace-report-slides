@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- 统一页眉 -->
+  <text x="64" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="32" font-weight="700" fill="#162473">对人盘点：产品研发协同顺畅，测试人力是放量核心瓶颈</text>
+  <rect x="64" y="74" width="88" height="4" rx="2" fill="#2537B8"/>
+  <image href="images/brand-mark.png" x="1180" y="24" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 左侧浅冰蓝：跨职能专项组状态矩阵 -->
+  <rect x="64" y="114" width="548" height="514" rx="12" fill="#EEF1FD"/>
+  <text x="92" y="158" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">跨职能协作运行状态（对人专页）</text>
+
+  <!-- Row 1 -->
+  <text x="92" y="216" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#181C27">产品 &amp; 交互设计</text>
+  <rect x="460" y="191" width="124" height="34" rx="17" fill="#EFF9F4" stroke="#B7E4CE" stroke-width="1"/>
+  <text x="522" y="215" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#16724D">协作顺畅</text>
+  <text x="92" y="250" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">设计稿提前走查，开发阶段返工明显减少</text>
+  <line x1="92" y1="274" x2="584" y2="274" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <text x="92" y="320" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#181C27">前端 &amp; 后端研发</text>
+  <rect x="460" y="295" width="124" height="34" rx="17" fill="#EFF9F4" stroke="#B7E4CE" stroke-width="1"/>
+  <text x="522" y="319" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#16724D">交付稳定</text>
+  <text x="92" y="354" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">10 月零 P0 落地，11 月底如期交出自动审核</text>
+  <line x1="92" y1="378" x2="584" y2="378" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Row 3: 瓶颈突出 -->
+  <rect x="82" y="392" width="512" height="96" rx="10" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="102" y="428" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#B91C1C">专职测试（QA）</text>
+  <rect x="450" y="403" width="128" height="34" rx="17" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="514" y="427" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#B91C1C">满载瓶颈</text>
+  <text x="102" y="466" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#7F1D1D">既保老流程回归又要测自动审核，排队严重</text>
+
+  <!-- Row 4 -->
+  <text x="92" y="534" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#181C27">客服 &amp; 业务运营</text>
+  <rect x="460" y="509" width="124" height="34" rx="17" fill="#EFF9F4" stroke="#B7E4CE" stroke-width="1"/>
+  <text x="522" y="533" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#16724D">配合到位</text>
+  <text x="92" y="568" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">按周归集客户投诉标签，支撑上线验证判断</text>
+
+  <!-- 右侧纯白区：3 点对人复盘与资源诉求 -->
+  <circle cx="668" cy="144" r="20" fill="#2537B8"/>
+  <text x="668" y="151" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">01</text>
+  <text x="704" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">做得顺的地方：前置走查大幅降返工</text>
+  <text x="704" y="192" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">产品与研发接口明确，设计阶段即完成异常分支</text>
+  <text x="704" y="222" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">确认，上线节奏稳定，跨组沟通耗时较往期下降。</text>
+
+  <line x1="648" y1="256" x2="1216" y2="256" stroke="#DDE3F0" stroke-width="1.2"/>
+
+  <circle cx="668" cy="306" r="20" fill="#B91C1C"/>
+  <text x="668" y="313" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">02</text>
+  <text x="704" y="314" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#B91C1C">卡壳的地方：测试人力卡住扩量节奏</text>
+  <text x="704" y="354" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">自动审核涉及规则分支与老版本兼容性回归，</text>
+  <text x="704" y="384" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">目前单人测试承压，已成为扩至 30% 及 Q1</text>
+  <text x="704" y="414" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">新需求的明确瓶颈，不补位将直接延误排期。</text>
+
+  <!-- 右下明确资源诉求高亮框 -->
+  <rect x="648" y="454" width="568" height="174" rx="12" fill="#162473"/>
+  <rect x="676" y="482" width="166" height="36" rx="18" fill="#2537B8"/>
+  <text x="759" y="507" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">明确资源诉求</text>
+  <text x="676" y="556" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">申请明年 Q1 为专项组补充 1 名专职测试</text>
+  <text x="676" y="596" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#C7D2F8">同步保障自动审核全国放量压测与 Q1 新需求顺利启动</text>
+
+  <!-- 统一页脚 -->
+  <line x1="64" y1="654" x2="1216" y2="654" stroke="#DDE3F0" stroke-width="1"/>
+  <text x="64" y="688" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">客户线上开通流程优化与自动审核专项汇报</text>
+  <text x="1216" y="688" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#8E99B2">08</text>
+</svg>

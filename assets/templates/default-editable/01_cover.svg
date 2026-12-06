@@ -1,10 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
-  <image href="images/cover-bg.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
-  <rect x="88" y="176" width="8" height="214" rx="4" fill="#5EEAD4"/>
-  <text x="120" y="212" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#99F6E4">QUARTERLY WORK REPORT · 阶段工作汇报</text>
-  <text x="120" y="286" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">季度业务复盘与下阶段规划</text>
-  <text x="120" y="346" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="24" fill="#CBD5E1">对事讲清业务结果与取舍，对人盘清团队效率与成长</text>
-  <line x1="120" y1="454" x2="660" y2="454" stroke="#475569" stroke-width="1"/>
-  <text x="120" y="498" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#E2E8F0">汇报角色：部门经理（示例，可替换为任意岗位）</text>
-  <text x="120" y="534" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#94A3B8">汇报周期：2026 年第三季度 · 示例演示版</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="coverFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2537B8"/>
+      <stop offset="100%" stop-color="#4B63E8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="images/cover-visual.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="840" height="720" fill="url(#coverFade)"/>
+
+  <!-- 顶部品牌角标与轻标签 -->
+  <image href="images/brand-mark.png" x="72" y="54" width="44" height="44" preserveAspectRatio="xMidYMid meet"/>
+  <rect x="130" y="60" width="332" height="32" rx="16" fill="#EEF1FD" stroke="#C7D2F8" stroke-width="1"/>
+  <text x="296" y="82" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#2537B8">项目负责人阶段复盘</text>
+
+  <!-- 知觉蓝引导条与封面主标题 -->
+  <rect x="72" y="182" width="88" height="5" rx="2.5" fill="url(#accentRule)"/>
+  <text x="72" y="274" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="60" font-weight="700" fill="#162473">客户线上开通提效</text>
+  <text x="72" y="354" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="60" font-weight="700" fill="#2537B8">与自动审核专项汇报</text>
+
+  <text x="72" y="422" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="400" fill="#3B4559">6 步简 3 步已上线见效，自动审核 10% 试运行待拍板</text>
+
+  <!-- 底部元信息区 -->
+  <line x1="72" y1="538" x2="620" y2="538" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="72" y="578" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#162473">汇报人：项目负责人 · 客户体验与流程优化专项组</text>
+  <text x="72" y="614" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">8 分钟会议版本 ｜ 先汇报业务结果与拍板，再盘点协作与下季规划</text>
 </svg>

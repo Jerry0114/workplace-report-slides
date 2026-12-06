@@ -74,18 +74,18 @@ python3 scripts/ppt_engine.py import-template /path/to/company-template.pptx -o 
      python3 scripts/ppt_engine.py sync-html-theme DECK --from-template ./company-templates/<项目>/template_output --mode generate
      ```
 
-### B2. 开箱试用默认中性模板（无需从零建模板时）
+### B2. 开箱试用默认知觉蓝模板（无需从零建模板时）
 
-本技能已内置两套完全脱敏的**墨岩青灰（`#1E293B` + `#2E6B62`）中性职场默认模板**，不带任何企业品牌标识，适合首次试跑或时间紧迫时快速成稿：
+本技能已内置两套对标 B 端外部路演水准、完全脱敏的**知觉蓝（`#2537B8` + `#162473`）默认职场模板**，搭配上海陆家嘴与北京 CBD 四幕城市光影底图，内置「客户线上开通提效与自动审核专项（项目负责人 8 分钟复盘）」10 页实战示范内容，不带任何第三方企业私有标识：
 
-- **默认原生可编辑 PPTX 模板包**：位于 [assets/templates/default-editable/](../assets/templates/default-editable/design_spec.md)（8 页核心职场页型，含可扩展目录与「对事＋对人」双栏，内附已验证可双击试用的 `sample-default-report.pptx`）。一键起步：
+- **默认原生可编辑 PPTX 模板包**：位于 [assets/templates/default-editable/](../assets/templates/default-editable/design_spec.md)（10 页完整实战页型，涵盖城市封面、线稿目录、柱线趋势图、前后对比、试运行双方案拍板、对人团队瓶颈与四阶段路线图，内附已验证可双击改字的 `sample-default-report.pptx`）。一键起步：
   ```sh
   python3 scripts/ppt_engine.py init-editable <项目名> --dir ./output --use-default-template --seed-slides
   ```
-- **默认离线 HTML 汇报模板**：位于 [assets/starter/](../assets/starter/index.html)（支持 10 种职场版式，含 9 页开箱可播示例）。支持 `neutral`（默认墨岩青灰）、`slate`、`teal`、`sand` 四套中性预设，叠加用户 Logo 与主色即可定制：
+- **默认离线 HTML 汇报模板**：位于 [assets/starter/](../assets/starter/index.html)（支持 12 种职场版式，含同源 10 页开箱可播实战示例）。支持 `cobalt`/`neutral`（默认知觉蓝）、`slate`、`teal`、`sand` 五套预设，叠加用户 Logo 与主色即可定制：
   ```sh
   python3 scripts/init_deck.py DECK
-  python3 scripts/set_theme.py DECK --mode generate --preset neutral --logo logo.png --accent '#2E6B62'
+  python3 scripts/set_theme.py DECK --mode generate --preset cobalt --logo logo.png --accent '#2537B8'
   ```
 
 **按职级沟通气质选色调参考**：

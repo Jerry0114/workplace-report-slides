@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
-  <image href="images/closing-bg.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
-  <text x="640" y="256" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#99F6E4">NEXT STEP · 下阶段起跑</text>
-  <text x="640" y="338" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF">确认优先级与资源后即刻推进</text>
-  <rect x="580" y="378" width="120" height="4" rx="2" fill="#5EEAD4"/>
-  <text x="640" y="438" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22" fill="#CBD5E1">感谢各位指导，欢迎就重点结果、团队配置与待拍板方案交流</text>
-</svg>

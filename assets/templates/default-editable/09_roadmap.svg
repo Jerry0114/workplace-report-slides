@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- 统一页眉 -->
+  <text x="64" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="32" font-weight="700" fill="#162473">四阶段推进路线：先稳放量，Q1 再启老客户续费提醒</text>
+  <rect x="64" y="74" width="88" height="4" rx="2" fill="#2537B8"/>
+  <image href="images/brand-mark.png" x="1180" y="24" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 横向阶段连接轴线 -->
+  <line x1="184" y1="184" x2="1096" y2="184" stroke="#CBD5E1" stroke-width="3"/>
+
+  <!-- 阶段 01 -->
+  <circle cx="184" cy="184" r="28" fill="#2537B8"/>
+  <text x="184" y="192" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">01</text>
+  <text x="184" y="138" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#2537B8">12 月中</text>
+  <rect x="118" y="232" width="132" height="34" rx="17" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+  <text x="184" y="256" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#B45309">待本次拍板</text>
+  <text x="72" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">节前扩至 30% 灰度</text>
+  <text x="72" y="348" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">按方案 A 放开 30% 订单</text>
+  <text x="72" y="378" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">白名单，监测异常单拦截</text>
+  <text x="72" y="408" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">准确率与人工转审时效。</text>
+
+  <line x1="348" y1="234" x2="348" y2="502" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- 阶段 02 -->
+  <circle cx="488" cy="184" r="28" fill="#2537B8"/>
+  <text x="488" y="192" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">02</text>
+  <text x="488" y="138" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#2537B8">明年 1 月</text>
+  <rect x="422" y="232" width="132" height="34" rx="17" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="488" y="256" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#B91C1C">资源补位</text>
+  <text x="372" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">补充 1 名专职测试</text>
+  <text x="372" y="348" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">补齐测试排期卡口，完成</text>
+  <text x="372" y="378" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">全分支回归用例沉淀与高</text>
+  <text x="372" y="408" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">并发压测，托底全量发布。</text>
+
+  <line x1="646" y1="234" x2="646" y2="502" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- 阶段 03 -->
+  <circle cx="792" cy="184" r="28" fill="#4B63E8"/>
+  <text x="792" y="192" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">03</text>
+  <text x="792" y="138" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#4B63E8">明年 2 月</text>
+  <rect x="720" y="232" width="144" height="34" rx="17" fill="#EEF1FD" stroke="#B9C7F5" stroke-width="1"/>
+  <text x="792" y="256" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#2537B8">灰度后推进</text>
+  <text x="670" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">自动审核全国放量</text>
+  <text x="670" y="348" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">当 30% 灰度指标达标且</text>
+  <text x="670" y="378" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">人力补位到位后，分批切</text>
+  <text x="670" y="408" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">换全国自动审核全量覆盖。</text>
+
+  <line x1="944" y1="234" x2="944" y2="502" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- 阶段 04 -->
+  <circle cx="1096" cy="184" r="28" fill="#64748B"/>
+  <text x="1096" y="192" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">04</text>
+  <text x="1096" y="138" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#475569">明年 3 月</text>
+  <rect x="1008" y="232" width="176" height="34" rx="17" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1096" y="256" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">计划中 · 未动工</text>
+  <text x="968" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#181C27">老客户续费提醒立项</text>
+  <text x="968" y="348" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">12 月初会后定下 Q1 计划，</text>
+  <text x="968" y="378" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">目前尚未动工，待自动审</text>
+  <text x="968" y="408" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">核稳态运行后启动需求评审。</text>
+
+  <!-- 底部浅冰蓝状态边界重申带 -->
+  <rect x="64" y="538" width="1152" height="90" rx="10" fill="#EEF1FD"/>
+  <rect x="64" y="538" width="5" height="90" rx="2.5" fill="#2537B8"/>
+  <text x="90" y="576" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#162473">状态严格区分（避免误判）：</text>
+  <text x="364" y="576" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">3 步简化已于 10 月上线见效；自动审核目前仅 10% 试运行待拍板；</text>
+  <text x="90" y="610" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">「老客户到期续费提醒」为明年 Q1 计划，当前尚未动工，不承诺提前上线。</text>
+
+  <!-- 统一页脚 -->
+  <line x1="64" y1="654" x2="1216" y2="654" stroke="#DDE3F0" stroke-width="1"/>
+  <text x="64" y="688" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">客户线上开通流程优化与自动审核专项汇报</text>
+  <text x="1216" y="688" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#8E99B2">09</text>
+</svg>

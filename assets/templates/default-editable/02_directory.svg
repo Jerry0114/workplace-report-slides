@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="images/directory-clean-visual.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- 右上角脱敏品牌角标 -->
+  <image href="images/brand-mark.png" x="1180" y="28" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 左侧目录主区 -->
+  <text x="72" y="264" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="56" font-weight="700" fill="#162473">目录</text>
+  <text x="72" y="302" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#4B63E8">CONTENTS</text>
+  <rect x="72" y="324" width="76" height="4" rx="2" fill="#2537B8"/>
+  <text x="72" y="378" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">先讲已上线结果与试运行拍板，</text>
+  <text x="72" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">再拆解团队协作与 Q1 推进安排。</text>
+
+  <!-- 右侧 2x2 独立可编辑目录模块 -->
+  <g id="directory-item-1">
+    <rect x="476" y="138" width="352" height="206" rx="14" fill="#FFFFFF" fill-opacity="0.90" stroke="#DDE3F0" stroke-width="1.5"/>
+    <circle cx="520" cy="184" r="22" fill="#2537B8"/>
+    <text x="520" y="191" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">01</text>
+    <text x="558" y="192" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#162473">业务结果与趋势</text>
+    <rect x="498" y="226" width="60" height="3" rx="1.5" fill="#4B63E8"/>
+    <text x="498" y="268" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">完成率 45% 升至 68%，</text>
+    <text x="498" y="298" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">繁琐类客诉环比降 40%</text>
+  </g>
+
+  <g id="directory-item-2">
+    <rect x="858" y="138" width="352" height="206" rx="14" fill="#FFFFFF" fill-opacity="0.90" stroke="#DDE3F0" stroke-width="1.5"/>
+    <circle cx="902" cy="184" r="22" fill="#2537B8"/>
+    <text x="902" y="191" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">02</text>
+    <text x="940" y="192" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#162473">改版方案与对比</text>
+    <rect x="880" y="226" width="60" height="3" rx="1.5" fill="#4B63E8"/>
+    <text x="880" y="268" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">6 步合并 3 步并删 8 个字段，</text>
+    <text x="880" y="298" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">10 月初零 P0 事故上线</text>
+  </g>
+
+  <g id="directory-item-3">
+    <rect x="476" y="376" width="352" height="206" rx="14" fill="#FFFFFF" fill-opacity="0.90" stroke="#DDE3F0" stroke-width="1.5"/>
+    <circle cx="520" cy="422" r="22" fill="#2537B8"/>
+    <text x="520" y="429" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">03</text>
+    <text x="558" y="430" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#162473">试运行与拍板</text>
+    <rect x="498" y="464" width="60" height="3" rx="1.5" fill="#4B63E8"/>
+    <text x="498" y="506" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">自动审核已跑通 10% 试点，</text>
+    <text x="498" y="536" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">对照节前 30% 与节后全量方案</text>
+  </g>
+
+  <g id="directory-item-4">
+    <rect x="858" y="376" width="352" height="206" rx="14" fill="#FFFFFF" fill-opacity="0.90" stroke="#DDE3F0" stroke-width="1.5"/>
+    <circle cx="902" cy="422" r="22" fill="#2537B8"/>
+    <text x="902" y="429" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">04</text>
+    <text x="940" y="430" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#162473">协作与下季规划</text>
+    <rect x="880" y="464" width="60" height="3" rx="1.5" fill="#4B63E8"/>
+    <text x="880" y="506" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">专职测试排期瓶颈与补位诉求，</text>
+    <text x="880" y="536" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">明年 Q1 续费提醒计划边界</text>
+  </g>
+
+  <!-- 页脚 -->
+  <line x1="64" y1="654" x2="1216" y2="654" stroke="#DDE3F0" stroke-width="1"/>
+  <text x="64" y="688" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">客户线上开通流程优化与自动审核专项汇报</text>
+  <text x="1216" y="688" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#8E99B2">02</text>
+</svg>

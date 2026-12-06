@@ -1,8 +1,11 @@
-# 规格锁定（spec_lock）
+# 模板工程锁定规范（spec_lock.md）
 
-- 画布：`ppt169`，统一 `viewBox="0 0 1280 720"`
-- 主字体栈：`PingFang SC, Microsoft YaHei, Arial, sans-serif`
-- 最小可见字号：`16px`（正文常规 `16–18px`，卡片标题 `20–22px`，页面结论标题 `28–32px`，封面／章节 `48–56px`）
-- 内容页安全区：`x=60..1220, y=118..658`（顶部预留结论标题与强调短线，底部预留细灰页脚线与页码）
-- 底图清单：`images/cover-bg.png`、`images/toc-bg.png`、`images/chapter-bg.png`、`images/closing-bg.png`
-- 可编辑红线：所有标题、正文、目录项、数字、状态徽章、卡片和表头均为原生 SVG 文本与形状；导出强制 `-a none -t none`
+1. 画布尺寸统一锁定 `viewBox="0 0 1280 720"`（16:9 宽屏，严禁混用其他比例）。
+2. 所有 SVG 属性遵循原生 DrawingML 转换安全子集：
+   - 禁用 `rgba()`，透明度一律使用 `fill-opacity` / `stroke-opacity`。
+   - 禁用 `<style>`、`class`、`<foreignObject>`、`<textPath>`、`@font-face`、`<animate*>`、`<script>`、`<symbol>`+`<use>`、`<g opacity>`。
+   - 禁止 `<use data-icon="...">`，简明图形直接使用内联 `<path>` / `<circle>` / `<rect>`。
+3. 字体与字号锁定：`font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif"`，全部可见文本 `font-size >= 20`。
+4. 目录页 `02_directory.svg` 保留独立可编辑分组 `directory-item-1` ~ `directory-item-4`。
+5. 四类叙事页底图 `cover-visual.png`、`directory-clean-visual.png`、`chapter-visual.png`、`closing-visual.png` 不包含任何烘培文字、数字或伪标志。
+6. 导出原生 PPTX 默认采用 `-a none -t none`（零动画、零转场）。

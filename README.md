@@ -27,9 +27,9 @@
 </p>
 
 <details>
-<summary>查看内置两套脱敏中性默认模板真实渲染实样（离线 HTML 10 版式 ＋ 原生可编辑 PPTX）</summary>
+<summary>查看内置知觉蓝路演双套默认模板真实渲染实样（离线 HTML ＋ 原生可编辑 PPTX）</summary>
 
-![内置两套脱敏中性默认模板真实渲染实样：离线 HTML 对事＋对人双维度页与 KPI 总账页，以及原生可编辑 PPTX 里程碑决策页与 4 模块可扩展目录页](docs/preview-templates.png)
+![内置知觉蓝 #2537B8 双套汇报模板真实渲染实样：上海陆家嘴白昼知觉蓝封面、8–11 月开通完成率柱线组合图、自动审核 10% 试点拍板对比页及对人专项测试瓶颈页](docs/preview-templates.png)
 
 </details>
 
@@ -67,7 +67,7 @@
 | :--- | :--- | :--- |
 | **1. 你已有公司 PPT 模板** | 用 `ppt_engine.py import-template` **免 LibreOffice 直接解包 `.pptx`**，提取主题色、字体、母版分层与底图；可直接输出**原生可编辑 `.pptx`**，也可同步到**离线 HTML／PNG／图片型 `.pptx`** | [模板决策指南](references/templates.md) |
 | **2. 你没有公司模板（想打造一套）** | 提供公司名、Logo、品牌色、官网或参考风格，按**四标签输入状态表（`[事实]`/`[建议]`/`[决策]`/`[缺失]`）+ 三道门禁**打造可复用、可扩展（目录 ≥ 3 独立模块）的公司品牌模板包，过双审计并一键同步 HTML 主题 | [公司模板打造满血指南](references/template-builder-guide.md) |
-| **3. 首次试用或时间紧快出** | 直接启用本 Skill 内置的**两套完全脱敏中性默认模板（墨岩青灰 `#1E293B` + `#2E6B62`，零企业私有标识）**：<br>• **默认原生可编辑模板包**：[default-editable/](assets/templates/default-editable/design_spec.md)（8 页核心页型，附可双击改字的 [sample-default-report.pptx](assets/templates/default-editable/sample-default-report.pptx)）<br>• **默认离线 HTML 模板**：[starter/](assets/starter/index.html)（支持 10 种职场版式，自带 9 页可试播示例） | [原生可编辑指南](references/editable-pptx-guide.md) · [双端口交付与验收](references/production.md) |
+| **3. 首次试用或时间紧快出** | 直接启用本 Skill 内置的**两套知觉蓝 `#2537B8` B 端路演级默认模板（上海／北京四幕城市底图，零第三方企业私有标识）**：<br>• **默认原生可编辑模板包**：[default-editable/](assets/templates/default-editable/design_spec.md)（10 页项目负责人实战范本：城市封面、线稿目录、柱线趋势图、前后对比、试点拍板与「对人」专页，附可双击改字的 [sample-default-report.pptx](assets/templates/default-editable/sample-default-report.pptx)）<br>• **默认离线 HTML 模板**：[starter/](assets/starter/index.html)（升级至 12 种职场版式，含同源 10 页开箱可播实战示例） | [原生可编辑指南](references/editable-pptx-guide.md) · [双端口交付与验收](references/production.md) |
 
 ### 一键试跑体验（Python 3.9+）
 
@@ -79,14 +79,14 @@ cd workplace-report-slides
 pip install -r scripts/requirements-core.txt
 python3 scripts/ppt_engine.py preflight
 
-# 1. 试跑端口一：基于内置默认中性模板，一键生成 8 页原生可编辑 .pptx 并结构校验
+# 1. 试跑端口一：基于内置知觉蓝路演默认模板，一键生成 10 页原生可编辑 .pptx 并结构校验
 python3 scripts/ppt_engine.py init-editable try-report --dir ./output --use-default-template --seed-slides
 python3 scripts/ppt_engine.py quality-project ./output/try-report_*
 python3 scripts/ppt_engine.py finalize ./output/try-report_*
 python3 scripts/ppt_engine.py export-pptx ./output/try-report_* --no-notes
 python3 scripts/ppt_engine.py verify-pptx ./output/try-report_*/exports/*.pptx
 
-# 2. 试跑端口二：一键初始化 10 版式离线 HTML 汇报（浏览器直接打开 ./try-html/index.html）
+# 2. 试跑端口二：一键初始化 12 版式知觉蓝离线 HTML 汇报（浏览器直接打开 ./try-html/index.html）
 python3 scripts/init_deck.py ./try-html
 ```
 
@@ -146,8 +146,8 @@ workplace-report-slides/
 ├── assets/
 │   ├── branding/                        # 品牌标识套装（report-mark.svg / white / 512px PNG）
 │   ├── readme/                          # 定制 Hero 图、五步流程 SVG、五级岗位图谱与章节横幅
-│   ├── templates/default-editable/      # 内置默认中性原生可编辑 PPTX 模板包（8 页＋样例 .pptx）
-│   ├── starter/                         # 内置默认中性 10 版式离线 HTML 汇报模板（含 9 页示例）
+│   ├── templates/default-editable/      # 内置知觉蓝路演风原生可编辑 PPTX 模板包（10 页＋样例 .pptx）
+│   ├── starter/                         # 内置知觉蓝 12 版式离线 HTML 汇报模板（含 10 页实战示例）
 │   └── examples/                        # 大纲、上屏展示稿与独立演讲建议稿对照示例
 ├── engine/                              # 自主内置原生 SVG↔DrawingML PPTX 与模板解析引擎
 ├── references/                          # 方法论总纲、五级岗位独立指南与全流程执行手册

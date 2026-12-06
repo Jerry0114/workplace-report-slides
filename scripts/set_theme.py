@@ -11,12 +11,13 @@ from tempfile import TemporaryDirectory
 
 
 PRESETS = {
-    "neutral": {"accent": "#2E6B62", "ink": "#1E293B", "paper": "#F8FAFC"},
+    "cobalt": {"accent": "#2537B8", "ink": "#162473", "paper": "#FFFFFF"},
+    "neutral": {"accent": "#2537B8", "ink": "#162473", "paper": "#FFFFFF"},
     "slate": {"accent": "#4859B5", "ink": "#162238", "paper": "#F7F8FC"},
     "teal": {"accent": "#166A58", "ink": "#16352D", "paper": "#F2F8F5"},
     "sand": {"accent": "#945021", "ink": "#322319", "paper": "#FBF7EF"},
 }
-ROLES = ("cover", "section", "content", "closing")
+ROLES = ("cover", "agenda", "section", "content", "closing")
 BACKGROUNDS = {".png", ".jpg", ".jpeg"}
 PREFIX = "window.REPORT_THEME = "
 

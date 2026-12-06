@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- 统一页眉 -->
+  <text x="64" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="32" font-weight="700" fill="#162473">自动审核 10% 试点跑通，建议节前扩至 30% 控制风险</text>
+  <rect x="64" y="74" width="88" height="4" rx="2" fill="#2537B8"/>
+  <image href="images/brand-mark.png" x="1180" y="24" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 顶部状态边界提示带 -->
+  <rect x="64" y="108" width="1152" height="58" rx="8" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+  <rect x="78" y="119" width="326" height="36" rx="18" fill="#B45309"/>
+  <text x="241" y="144" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">开发完成 · 10% 试运行 · 待拍板</text>
+  <text x="422" y="144" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#78350F">11 月底已完成编码，当前仅覆盖 10% 订单，尚未全国放量。</text>
+
+  <!-- 方案 A（推荐） -->
+  <rect x="64" y="186" width="560" height="340" rx="12" fill="#F6F8FE" stroke="#2537B8" stroke-width="2"/>
+  <rect x="64" y="186" width="560" height="8" rx="4" fill="#2537B8"/>
+  <rect x="92" y="215" width="134" height="36" rx="18" fill="#2537B8"/>
+  <text x="159" y="240" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">方案 A 推荐</text>
+  <text x="240" y="241" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#162473">节前扩至 30% 灰度放量</text>
+
+  <line x1="92" y1="270" x2="596" y2="270" stroke="#D5DDF5" stroke-width="1"/>
+
+  <text x="92" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#2537B8">核心收益</text>
+  <text x="196" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#181C27">用中等流量验证规则边界，可控消化</text>
+  <text x="196" y="338" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#181C27">特殊单据，避免春节前后出现系统卡堵。</text>
+
+  <line x1="92" y1="364" x2="596" y2="364" stroke="#E2E8F5" stroke-width="1"/>
+
+  <text x="92" y="400" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#5B6478">主要代价</text>
+  <text x="196" y="400" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">全国全量见效比方案 B 延后约 3 周，</text>
+  <text x="196" y="430" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">需测试额外执行两轮规则回归校验。</text>
+
+  <line x1="92" y1="454" x2="596" y2="454" stroke="#E2E8F5" stroke-width="1"/>
+
+  <text x="92" y="492" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#16724D">即刻动作</text>
+  <text x="196" y="492" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#162473">拍板后本周锁定 30% 灰度白名单。</text>
+
+  <!-- 方案 B（备选） -->
+  <rect x="656" y="186" width="560" height="340" rx="12" fill="#FFFFFF" stroke="#DDE3F0" stroke-width="1.5"/>
+  <rect x="656" y="186" width="560" height="6" rx="3" fill="#CBD5E1"/>
+  <rect x="684" y="215" width="134" height="36" rx="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="751" y="240" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">方案 B 备选</text>
+  <text x="832" y="241" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#181C27">节后一次性全国放开</text>
+
+  <line x1="684" y1="270" x2="1188" y2="270" stroke="#E5EBF5" stroke-width="1"/>
+
+  <text x="684" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">主要收益</text>
+  <text x="788" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">只做一次配置切换，全部门同日切换，</text>
+  <text x="788" y="338" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">宣传与客服口径无需分阶段更新。</text>
+
+  <line x1="684" y1="364" x2="1188" y2="364" stroke="#E5EBF5" stroke-width="1"/>
+
+  <text x="684" y="400" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#B91C1C">潜在风险</text>
+  <text x="788" y="400" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">10% 跳 100% 跨度过大，规则误拦截或</text>
+  <text x="788" y="430" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">峰值超时将瞬间引发大面积客服积压。</text>
+
+  <line x1="684" y1="454" x2="1188" y2="454" stroke="#E5EBF5" stroke-width="1"/>
+
+  <text x="684" y="492" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#B45309">前置条件</text>
+  <text x="788" y="492" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">需临时抽调人工兜底，且测试排期不足。</text>
+
+  <!-- 底部深知觉蓝拍板栏 -->
+  <rect x="64" y="548" width="1152" height="80" rx="10" fill="#162473"/>
+  <rect x="88" y="566" width="166" height="44" rx="8" fill="#2537B8"/>
+  <text x="171" y="595" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">建议管理层拍板</text>
+  <text x="278" y="596" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="400" fill="#FFFFFF">批准方案 A，以“节前 30% 灰度达标 → 节后稳步全国放量”节奏推进，兼顾安全与速度。</text>
+
+  <!-- 统一页脚 -->
+  <line x1="64" y1="654" x2="1216" y2="654" stroke="#DDE3F0" stroke-width="1"/>
+  <text x="64" y="688" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">客户线上开通流程优化与自动审核专项汇报</text>
+  <text x="1216" y="688" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#8E99B2">07</text>
+</svg>

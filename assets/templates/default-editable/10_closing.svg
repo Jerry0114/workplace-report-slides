@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="closingFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E1A54" stop-opacity="0.94"/>
+      <stop offset="56%" stop-color="#162473" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#162473" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="#0E1A54"/>
+  <image href="images/closing-visual.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="900" height="720" fill="url(#closingFade)"/>
+
+  <!-- 知觉蓝高亮装饰短条 -->
+  <rect x="72" y="218" width="88" height="5" rx="2.5" fill="#4B63E8"/>
+
+  <!-- 结尾主副标题 -->
+  <text x="72" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">聚焦结果，稳步推进</text>
+  <text x="72" y="372" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="400" fill="#DCE4FF">确认 30% 灰度放量方案与 Q1 测试补位后，专项组即刻进入下一阶段执行</text>
+
+  <!-- 底部收束 -->
+  <line x1="72" y1="538" x2="620" y2="538" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.5"/>
+  <text x="72" y="582" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">感谢审阅与指导 · 欢迎现场质询与拍板</text>
+  <text x="72" y="618" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#C7D2F8">客户体验与流程优化专项组 ｜ 客户线上开通提效与自动审核专项</text>
+</svg>

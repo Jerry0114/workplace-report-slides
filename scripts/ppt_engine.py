@@ -438,11 +438,16 @@ def extract_color_from_template(template_dir: Path) -> tuple[str | None, str | N
         except Exception:
             pass
     design_spec = template_dir / "design_spec.md"
-    if not accent and design_spec.is_file():
+    if design_spec.is_file():
         txt = design_spec.read_text(encoding="utf-8", errors="ignore")
-        m = re.search(r"primary_color:\s*['\"]?(#[0-9a-fA-F]{6})['\"]?", txt)
-        if m:
-            accent = m.group(1)
+        if not accent:
+            m = re.search(r"primary_color:\s*['\"]?(#[0-9a-fA-F]{6})['\"]?", txt)
+            if m:
+                accent = m.group(1)
+        if not ink:
+            m = re.search(r"secondary_color:\s*['\"]?(#[0-9a-fA-F]{6})['\"]?", txt)
+            if m:
+                ink = m.group(1)
     def norm(c: str | None) -> str | None:
         if not c:
             return None
@@ -484,6 +489,7 @@ def command_sync_html_theme(args: argparse.Namespace) -> int:
     img_dir = template_dir / "images" if (template_dir / "images").is_dir() else template_dir / "assets"
     role_candidates = {
         "cover": ("cover-bg.png", "cover-visual.png", "cover-background.png", "cover.png"),
+        "agenda": ("directory-clean-visual.png", "toc-bg.png", "agenda-bg.png", "agenda.png"),
         "section": ("chapter-bg.png", "chapter-visual.png", "section-background.png", "section.png"),
         "content": ("content-bg.png", "content-background.png", "content-visual.png", "content.png"),
         "closing": ("closing-bg.png", "closing-visual.png", "closing-background.png", "closing.png"),
@@ -498,7 +504,7 @@ def command_sync_html_theme(args: argparse.Namespace) -> int:
 
     logo_path = Path(args.logo).expanduser().resolve() if args.logo else None
     if logo_path is None and img_dir.is_dir():
-        for fname in ("logo.png", "brand-logo.png", "logo.webp"):
+        for fname in ("brand-mark.png", "logo.png", "brand-logo.png", "logo.webp"):
             if (img_dir / fname).is_file():
                 logo_path = img_dir / fname
                 break

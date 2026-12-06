@@ -44,7 +44,7 @@
 
     <!-- Right Version Pill -->
     <rect x="804" y="2" width="300" height="36" rx="18" fill="#EEF1FD" stroke="#C8D3F7" stroke-width="1.2"/>
-    <text x="954" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#2537B8">v2.0 · MIT · 可编辑 PPTX + HTML</text>
+    <text x="954" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#2537B8">v2.1 · MIT · 可编辑 PPTX + HTML</text>
   </g>
 
   <!-- Left Column: Title + Subtitle + Flow Gate Card -->
@@ -120,8 +120,8 @@
 
     <!-- Floating Proof Badges -->
     <g transform="translate(36 358)">
-      <rect width="230" height="36" rx="18" fill="#181C27"/>
-      <text x="115" y="24" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">离线 HTML · 10 种职场版式</text>
+      <rect width="246" height="36" rx="18" fill="#181C27"/>
+      <text x="123" y="24" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">离线 HTML · 知觉蓝 10 页范本</text>
     </g>
     <g transform="translate(362 358)">
       <rect width="184" height="36" rx="18" fill="#2537B8"/>

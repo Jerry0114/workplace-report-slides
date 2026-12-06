@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- 统一页眉 -->
+  <text x="64" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="32" font-weight="700" fill="#162473">6 步合并为 3 步并删减 8 个冗余字段，直击中途流失</text>
+  <rect x="64" y="74" width="88" height="4" rx="2" fill="#2537B8"/>
+  <image href="images/brand-mark.png" x="1180" y="24" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 左栏：深知觉蓝改版前卡点锚点卡 -->
+  <rect x="64" y="114" width="336" height="514" rx="12" fill="#162473"/>
+  <rect x="92" y="142" width="112" height="32" rx="16" fill="#2537B8"/>
+  <text x="148" y="165" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">改版前卡点</text>
+
+  <text x="92" y="220" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">流程过长拖垮转化</text>
+  <rect x="92" y="238" width="52" height="3" rx="1.5" fill="#4B63E8"/>
+
+  <circle cx="100" cy="288" r="5" fill="#93C5FD"/>
+  <text x="118" y="295" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">原有 6 步跨度太散</text>
+  <text x="118" y="325" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#C7D2F8">55% 客户填写到一半放弃，</text>
+  <text x="118" y="353" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#C7D2F8">8 月完成率长期停在 45%</text>
+
+  <circle cx="100" cy="404" r="5" fill="#93C5FD"/>
+  <text x="118" y="411" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">8 个非必填字段干扰</text>
+  <text x="118" y="441" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#C7D2F8">与开户主流程无关，拉长</text>
+  <text x="118" y="469" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#C7D2F8">单次填写时间并推高退回率</text>
+
+  <circle cx="100" cy="520" r="5" fill="#93C5FD"/>
+  <text x="118" y="527" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">客服频繁被催办进度</text>
+  <text x="118" y="557" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#C7D2F8">前端体验卡壳直接转为</text>
+  <text x="118" y="585" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#C7D2F8">人工客服重复解释工作量</text>
+
+  <!-- 中栏：纯白开放做法区 -->
+  <text x="430" y="148" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">关键改版动作（10 月初上线）</text>
+
+  <circle cx="452" cy="212" r="20" fill="#2537B8"/>
+  <text x="452" y="219" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">01</text>
+  <text x="486" y="218" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#181C27">6 步合并为 3 步极简链路</text>
+  <text x="486" y="252" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">将核验、录入与确认合并为三段页面，</text>
+  <text x="486" y="282" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">去掉来回跳转与重复等待。</text>
+
+  <line x1="430" y1="316" x2="818" y2="316" stroke="#DDE3F0" stroke-width="1.2"/>
+
+  <circle cx="452" cy="364" r="20" fill="#2537B8"/>
+  <text x="452" y="371" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">02</text>
+  <text x="486" y="370" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#181C27">果断砍掉 8 个非必填字段</text>
+  <text x="486" y="404" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">仅保留合规必需项，低频补充资料</text>
+  <text x="486" y="434" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">改为后置或复用已有档案。</text>
+
+  <line x1="430" y1="468" x2="818" y2="468" stroke="#DDE3F0" stroke-width="1.2"/>
+
+  <circle cx="452" cy="516" r="20" fill="#4B63E8"/>
+  <text x="452" y="523" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">03</text>
+  <text x="486" y="522" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#181C27">前置交互走查 · 零 P0 上线</text>
+  <text x="486" y="556" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">上线前联合走查全部异常分支，</text>
+  <text x="486" y="586" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">10 月初平稳发布，零严重故障。</text>
+
+  <!-- 右栏：浅冰蓝实绩验证卡 -->
+  <rect x="854" y="114" width="362" height="514" rx="12" fill="#EEF1FD"/>
+  <rect x="882" y="142" width="136" height="32" rx="16" fill="#EFF9F4" stroke="#B7E4CE" stroke-width="1"/>
+  <text x="950" y="165" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#16724D">已上线见效</text>
+
+  <text x="882" y="220" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">改版后真实收益</text>
+
+  <text x="882" y="294" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="44" font-weight="700" fill="#2537B8">45% → 68%</text>
+  <text x="882" y="330" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#181C27">线上开通完成率（+23 pct）</text>
+
+  <line x1="882" y1="364" x2="1188" y2="364" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="882" y="432" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="44" font-weight="700" fill="#162473">-40%</text>
+  <text x="882" y="468" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#181C27">“太繁琐”客服投诉环比下降</text>
+
+  <rect x="882" y="514" width="306" height="86" rx="8" fill="#FFFFFF" stroke="#D5DDF5" stroke-width="1"/>
+  <text x="900" y="550" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#2537B8">关键经验：</text>
+  <text x="900" y="582" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#3B4559">先砍冗余步骤，再稳上线验证。</text>
+
+  <!-- 统一页脚 -->
+  <line x1="64" y1="654" x2="1216" y2="654" stroke="#DDE3F0" stroke-width="1"/>
+  <text x="64" y="688" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">客户线上开通流程优化与自动审核专项汇报</text>
+  <text x="1216" y="688" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#8E99B2">06</text>
+</svg>

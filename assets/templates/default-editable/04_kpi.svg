@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- 统一页眉 -->
+  <text x="64" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="32" font-weight="700" fill="#162473">三步简化首月见效，开通完成率提升 23 个百分点</text>
+  <rect x="64" y="74" width="88" height="4" rx="2" fill="#2537B8"/>
+  <image href="images/brand-mark.png" x="1180" y="24" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 顶部浅冰蓝导语条 -->
+  <rect x="64" y="108" width="1152" height="64" rx="8" fill="#EEF1FD"/>
+  <rect x="64" y="108" width="5" height="64" rx="2.5" fill="#2537B8"/>
+  <text x="88" y="147" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#162473">口径边界：</text>
+  <text x="196" y="147" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">完成率与客诉均为 10 月流程简版上线后的真实运行结果；自动审核仅占 10% 试点，尚未计入全量收益。</text>
+
+  <!-- 中部三列开放白底指标区 -->
+  <g id="kpi-col-1">
+    <rect x="76" y="218" width="136" height="36" rx="18" fill="#EFF9F4" stroke="#B7E4CE" stroke-width="1"/>
+    <text x="144" y="243" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#16724D">已上线见效</text>
+    <text x="76" y="346" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="76" font-weight="700" fill="#2537B8">68%</text>
+    <text x="76" y="400" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#181C27">11 月线上开通完成率</text>
+    <text x="76" y="440" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">较改版前 45% 提升 +23 pct</text>
+    <text x="76" y="474" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">10 月初上线至今保持零 P0 事故</text>
+  </g>
+
+  <line x1="448" y1="218" x2="448" y2="504" stroke="#DDE3F0" stroke-width="1.5"/>
+
+  <g id="kpi-col-2">
+    <rect x="478" y="218" width="136" height="36" rx="18" fill="#EFF9F4" stroke="#B7E4CE" stroke-width="1"/>
+    <text x="546" y="243" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#16724D">已上线见效</text>
+    <text x="478" y="346" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="76" font-weight="700" fill="#162473">-40%</text>
+    <text x="478" y="400" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#181C27">“太繁琐”客服投诉量</text>
+    <text x="478" y="440" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">11 月统计环比显著回落</text>
+    <text x="478" y="474" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">前端表单减负直接减少客服催办</text>
+  </g>
+
+  <line x1="848" y1="218" x2="848" y2="504" stroke="#DDE3F0" stroke-width="1.5"/>
+
+  <g id="kpi-col-3">
+    <rect x="878" y="218" width="196" height="36" rx="18" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+    <text x="976" y="243" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#B45309">试运行 · 待拍板</text>
+    <text x="878" y="346" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="76" font-weight="700" fill="#4B63E8">10%</text>
+    <text x="878" y="400" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#181C27">自动审核试点订单占比</text>
+    <text x="878" y="440" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">11 月底完工，仅小流量灰度验证</text>
+    <text x="878" y="474" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">是否扩至 30% 需今日现场拍板</text>
+  </g>
+
+  <!-- 底部深知觉蓝行动摘要栏 -->
+  <rect x="64" y="544" width="1152" height="84" rx="10" fill="#162473"/>
+  <rect x="88" y="564" width="154" height="44" rx="8" fill="#2537B8"/>
+  <text x="165" y="593" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">本场汇报目标</text>
+  <text x="266" y="594" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="400" fill="#FFFFFF">请管理层选定自动审核放量节奏（建议节前扩至 30%），并确认明年 Q1 补充 1 名专职测试。</text>
+
+  <!-- 统一页脚 -->
+  <line x1="64" y1="654" x2="1216" y2="654" stroke="#DDE3F0" stroke-width="1"/>
+  <text x="64" y="688" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">客户线上开通流程优化与自动审核专项汇报</text>
+  <text x="1216" y="688" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#8E99B2">04</text>
+</svg>

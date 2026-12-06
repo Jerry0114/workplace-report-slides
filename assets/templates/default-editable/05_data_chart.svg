@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- 统一页眉 -->
+  <text x="64" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="32" font-weight="700" fill="#162473">8–11 月开通完成率逐月攀升，10 月初上线成为拐点</text>
+  <rect x="64" y="74" width="88" height="4" rx="2" fill="#2537B8"/>
+  <image href="images/brand-mark.png" x="1180" y="24" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 左侧宽区：手绘精准组合柱线图 (x=64..826, y=118..628) -->
+  <text x="64" y="136" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#162473">月度线上开通完成率走势（%）</text>
+
+  <!-- 图例 -->
+  <rect x="524" y="120" width="22" height="14" rx="3" fill="#2537B8"/>
+  <text x="554" y="135" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">完成率</text>
+  <line x1="646" y1="127" x2="684" y2="127" stroke="#4B63E8" stroke-width="3.5"/>
+  <circle cx="665" cy="127" r="5" fill="#FFFFFF" stroke="#4B63E8" stroke-width="2.5"/>
+  <text x="694" y="135" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">提升趋势</text>
+
+  <!-- 水平辅助网格线与 Y 轴刻度 (0% = 560, 80% = 200; 1% = 4.5px) -->
+  <line x1="128" y1="200" x2="812" y2="200" stroke="#E5EBF5" stroke-width="1" stroke-dasharray="5 5"/>
+  <text x="116" y="207" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">80%</text>
+
+  <line x1="128" y1="290" x2="812" y2="290" stroke="#E5EBF5" stroke-width="1" stroke-dasharray="5 5"/>
+  <text x="116" y="297" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">60%</text>
+
+  <line x1="128" y1="380" x2="812" y2="380" stroke="#E5EBF5" stroke-width="1" stroke-dasharray="5 5"/>
+  <text x="116" y="387" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">40%</text>
+
+  <line x1="128" y1="470" x2="812" y2="470" stroke="#E5EBF5" stroke-width="1" stroke-dasharray="5 5"/>
+  <text x="116" y="477" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">20%</text>
+
+  <!-- X 基线 -->
+  <line x1="128" y1="560" x2="812" y2="560" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- 10 月上线拐点竖向标记 -->
+  <line x1="470" y1="196" x2="470" y2="560" stroke="#4B63E8" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <rect x="348" y="170" width="244" height="36" rx="18" fill="#EEF1FD" stroke="#B9C7F5" stroke-width="1.2"/>
+  <text x="470" y="195" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#2537B8">10 月初 3 步版上线</text>
+
+  <!-- 4 根柱体: 8月 45%(h=202.5,y=357.5), 9月 47%(h=211.5,y=348.5), 10月 61%(h=274.5,y=285.5), 11月 68%(h=306,y=254) -->
+  <rect x="176" y="357" width="76" height="203" rx="6" fill="#B9C7F5"/>
+  <text x="214" y="338" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#5B6478">45%</text>
+  <text x="214" y="596" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">8 月（6 步）</text>
+
+  <rect x="346" y="348" width="76" height="212" rx="6" fill="#B9C7F5"/>
+  <text x="384" y="329" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#5B6478">47%</text>
+  <text x="384" y="596" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#5B6478">9 月（改版）</text>
+
+  <rect x="518" y="285" width="76" height="275" rx="6" fill="#4B63E8"/>
+  <text x="556" y="266" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#2537B8">61%</text>
+  <text x="556" y="596" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#162473">10 月（上线）</text>
+
+  <rect x="688" y="254" width="76" height="306" rx="6" fill="#2537B8"/>
+  <text x="726" y="235" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">68%</text>
+  <text x="726" y="596" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#2537B8">11 月（实绩）</text>
+
+  <!-- 折线与节点 -->
+  <polyline points="214,357 384,348 556,285 726,254" fill="none" stroke="#162473" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="214" cy="357" r="6" fill="#FFFFFF" stroke="#162473" stroke-width="3"/>
+  <circle cx="384" cy="348" r="6" fill="#FFFFFF" stroke="#162473" stroke-width="3"/>
+  <circle cx="556" cy="285" r="7" fill="#FFFFFF" stroke="#2537B8" stroke-width="3.5"/>
+  <circle cx="726" cy="254" r="7" fill="#FFFFFF" stroke="#2537B8" stroke-width="3.5"/>
+
+  <!-- 右侧浅冰蓝洞察面板 -->
+  <rect x="852" y="114" width="364" height="512" rx="12" fill="#EEF1FD"/>
+  <text x="880" y="158" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#162473">走势复盘结论</text>
+
+  <circle cx="896" cy="208" r="18" fill="#2537B8"/>
+  <text x="896" y="215" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">01</text>
+  <text x="926" y="216" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#162473">上线即产生跃升</text>
+  <text x="880" y="254" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">10 月初 3 步版上线当月完成率</text>
+  <text x="880" y="284" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">跃升 14 pct，11 月稳步站上 68%。</text>
+
+  <line x1="880" y1="318" x2="1188" y2="318" stroke="#CBD5E1" stroke-width="1"/>
+
+  <circle cx="896" cy="360" r="18" fill="#2537B8"/>
+  <text x="896" y="367" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">02</text>
+  <text x="926" y="368" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#162473">客服进线同步减压</text>
+  <text x="880" y="406" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">中途流失大幅收窄，11 月“太繁琐”</text>
+  <text x="880" y="436" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">类投诉较改版前环比下降 40%。</text>
+
+  <line x1="880" y1="470" x2="1188" y2="470" stroke="#CBD5E1" stroke-width="1"/>
+
+  <circle cx="896" cy="512" r="18" fill="#4B63E8"/>
+  <text x="896" y="519" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">03</text>
+  <text x="926" y="520" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#162473">严格隔离试点收益</text>
+  <text x="880" y="558" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">以上成果均来自流程减负，</text>
+  <text x="880" y="588" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#232A3B">10% 试点不混算为全量收益。</text>
+
+  <!-- 统一页脚 -->
+  <line x1="64" y1="654" x2="1216" y2="654" stroke="#DDE3F0" stroke-width="1"/>
+  <text x="64" y="688" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="400" fill="#8E99B2">客户线上开通流程优化与自动审核专项汇报</text>
+  <text x="1216" y="688" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#8E99B2">05</text>
+</svg>

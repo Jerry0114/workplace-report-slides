@@ -23,7 +23,7 @@ python3 scripts/ppt_engine.py preflight
 根据模板情况初始化可编辑 PPTX 项目工作区：
 
 ```sh
-# 场景 1：直接试用内置默认脱敏中性可编辑模板包（8 页核心职场页型，开箱即跑）
+# 场景 1：直接试用内置知觉蓝路演级可编辑模板包（10 页项目负责人实战页型，开箱即跑）
 python3 scripts/ppt_engine.py init-editable <项目名> --dir ./output --use-default-template --seed-slides
 
 # 场景 2：基于用户提供的公司 .pptx 模板（先解包导入，免 LibreOffice）

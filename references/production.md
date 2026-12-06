@@ -43,7 +43,7 @@ python3 scripts/init_deck.py DECK
 # 2. 直接沿用内置中性默认主题，或接入公司模板／自定义品牌色：
 # python3 scripts/ppt_engine.py sync-html-theme DECK --from-template ./imported-tpl --mode use --hide-footer
 # python3 scripts/set_theme.py DECK --mode use --content-background clean-content.png --cover-background clean-cover.png
-# python3 scripts/set_theme.py DECK --mode generate --preset neutral --logo logo.png --accent '#2E6B62'
+# python3 scripts/set_theme.py DECK --mode generate --preset cobalt --logo logo.png --accent '#2537B8'
 
 # 3. 写入确认后的上屏内容（deck.js + overrides.css），再运行浏览器检查与逐页导出
 node scripts/render.mjs DECK --check
