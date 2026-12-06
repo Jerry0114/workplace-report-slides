@@ -427,8 +427,11 @@
   }
 
   function fit() {
-    const scale = Math.min(stage.clientWidth / 1920, stage.clientHeight / 1080);
-    slide.style.setProperty("--scale", scale);
+    const pad = capture || document.fullscreenElement ? 0 : 28;
+    const availW = Math.max(1, stage.clientWidth - pad);
+    const availH = Math.max(1, stage.clientHeight - pad);
+    const scale = Math.min(availW / 1920, availH / 1080);
+    slide.style.setProperty("--scale", String(scale));
   }
 
   function setOverview(open) {
@@ -476,6 +479,8 @@
     event.preventDefault();
   });
   addEventListener("hashchange", () => draw((Number(location.hash.slice(1)) || 1) - 1));
+  addEventListener("resize", fit);
+  document.addEventListener("fullscreenchange", fit);
   new ResizeObserver(fit).observe(stage);
   draw((Number(capture ? query.get("page") : location.hash.slice(1)) || 1) - 1);
   fit();
